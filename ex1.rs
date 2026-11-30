@@ -6,5 +6,5 @@
 }*/
 fn main() {
   let minha_idade: u8 = 18; //u8 faz mais sentido dado que não existe ser humano com mais de 127 anos
-  println!("minha idade é: {minha_idade}");
+  println!("Minha idade é: {minha_idade}");
 }
