@@ -5,6 +5,6 @@
     println!("Minha idade é: {}", minha_idade); // não altere esta linha
 }*/
 fn main() {
-  let minha_idade: i8 = 18;
+  let minha_idade: u8 = 18; //u8 faz mais sentido dado que não existe ser humano com mais de 127 anos
   println!("minha idade é: {minha_idade}");
 }
