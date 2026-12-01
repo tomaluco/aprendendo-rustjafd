@@ -1,8 +1,10 @@
 mod dados_compostos;
 mod dados_primitivos;
+mod funcoes;
 fn main() {
     dados_compostos::compound_data_types();
     dados_primitivos::data_types();
+    funcoes::principal();
     let x: i32 = 10; //tipo inteiro signed imutavel
     let y: u32 = 8; //tipo inteiro unsigned, não aceita valores negativos
     let z: f64 = 3.14333;
@@ -46,5 +48,9 @@ fn main() {
         let letra = vetor1[3];
         println!("{letra}, {:?}", letra);
         println!("{:?}, {:?}, {:?}", nu, nm, unit);
+    }
+    //escopo para funcoes
+    {
+        funcoes::principal();
     }
 }
